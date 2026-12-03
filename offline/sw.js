@@ -1,5 +1,5 @@
 /* Bookmark Atlas Offline — service worker */
-const V='20261202-2108';
+const V='20261203-1023';
 const SHELL='atlas-shell-'+V, MEDIA='atlas-media-v1';
 const SHELL_FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{
